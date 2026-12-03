@@ -44,7 +44,6 @@ document.addEventListener('DOMContentLoaded', function() {
       let mensagem = `*Confirmação de Presença - Casamento Noivo & Noiva*\n\n`;
       mensagem += `👤 *Nome:* ${nome}\n`;
       mensagem += `⛪ *Celebração:* ${celebracao}\n`;
-      mensagem += `👥 *Acompanhantes:* ${acompanhantes}`;
 
       // Monta e abre a URL no WhatsApp
       const urlWhatsapp = `https://wa.me/${numeroWhatsapp}?text=${encodeURIComponent(mensagem)}`;
